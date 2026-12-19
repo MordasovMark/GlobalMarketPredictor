@@ -1,12 +1,12 @@
 {
   "app_version": "2.0.0",
-  "trained_at": "2026-12-12T22:23:10+00:00",
+  "trained_at": "2026-12-19T12:23:38+00:00",
   "data_source": "yahoo:10y",
-  "data_start": "2017-03-15",
-  "data_end": "2026-12-11",
-  "labelled_end": "2026-11-27",
-  "n_rows": 207379,
-  "n_tickers": 85,
+  "data_start": "2017-03-22",
+  "data_end": "2026-12-18",
+  "labelled_end": "2026-12-04",
+  "n_rows": 204933,
+  "n_tickers": 84,
   "features": [
     "ret_1d",
     "ret_5d",
@@ -49,267 +49,267 @@
     "purge_days": 10,
     "folds": [
       {
-        "train_end": "2020-03-02",
-        "test_start": "2020-03-17",
-        "test_end": "2020-06-15",
-        "train_rows": 62664,
-        "test_rows": 5292,
-        "seconds": 6.0
+        "train_end": "2020-03-09",
+        "test_start": "2020-03-24",
+        "test_end": "2020-06-22",
+        "train_rows": 61918,
+        "test_rows": 5229,
+        "seconds": 5.3
       },
       {
-        "train_end": "2020-06-01",
-        "test_start": "2020-06-16",
-        "test_end": "2020-09-14",
-        "train_rows": 67956,
-        "test_rows": 5292,
-        "seconds": 6.1
+        "train_end": "2020-06-08",
+        "test_start": "2020-06-23",
+        "test_end": "2020-09-21",
+        "train_rows": 67147,
+        "test_rows": 5229,
+        "seconds": 5.5
       },
       {
-        "train_end": "2020-08-28",
-        "test_start": "2020-09-15",
-        "test_end": "2020-12-11",
-        "train_rows": 73248,
-        "test_rows": 5292,
-        "seconds": 6.5
+        "train_end": "2020-09-04",
+        "test_start": "2020-09-22",
+        "test_end": "2020-12-18",
+        "train_rows": 72376,
+        "test_rows": 5229,
+        "seconds": 5.9
       },
       {
-        "train_end": "2020-11-27",
-        "test_start": "2020-12-14",
-        "test_end": "2021-03-16",
-        "train_rows": 78540,
-        "test_rows": 5344,
+        "train_end": "2020-12-04",
+        "test_start": "2020-12-21",
+        "test_end": "2021-03-23",
+        "train_rows": 77605,
+        "test_rows": 5286,
+        "seconds": 6.3
+      },
+      {
+        "train_end": "2021-03-09",
+        "test_start": "2021-03-24",
+        "test_end": "2021-06-22",
+        "train_rows": 82881,
+        "test_rows": 5292,
         "seconds": 6.8
       },
       {
-        "train_end": "2021-03-02",
-        "test_start": "2021-03-17",
-        "test_end": "2021-06-15",
-        "train_rows": 83874,
-        "test_rows": 5355,
-        "seconds": 7.2
+        "train_end": "2021-06-08",
+        "test_start": "2021-06-23",
+        "test_end": "2021-09-21",
+        "train_rows": 88173,
+        "test_rows": 5292,
+        "seconds": 7.1
       },
       {
-        "train_end": "2021-06-01",
-        "test_start": "2021-06-16",
-        "test_end": "2021-09-14",
-        "train_rows": 89229,
-        "test_rows": 5355,
-        "seconds": 7.5
+        "train_end": "2021-09-07",
+        "test_start": "2021-09-22",
+        "test_end": "2021-12-20",
+        "train_rows": 93465,
+        "test_rows": 5292,
+        "seconds": 7.4
       },
       {
-        "train_end": "2021-08-30",
-        "test_start": "2021-09-15",
-        "test_end": "2021-12-13",
-        "train_rows": 94584,
-        "test_rows": 5355,
-        "seconds": 7.9
+        "train_end": "2021-12-06",
+        "test_start": "2021-12-21",
+        "test_end": "2022-03-22",
+        "train_rows": 98757,
+        "test_rows": 5292,
+        "seconds": 7.7
       },
       {
-        "train_end": "2021-11-29",
-        "test_start": "2021-12-14",
-        "test_end": "2022-03-15",
-        "train_rows": 99939,
-        "test_rows": 5355,
-        "seconds": 8.2
+        "train_end": "2022-03-08",
+        "test_start": "2022-03-23",
+        "test_end": "2022-06-22",
+        "train_rows": 104049,
+        "test_rows": 5292,
+        "seconds": 8.1
       },
       {
-        "train_end": "2022-03-01",
-        "test_start": "2022-03-16",
-        "test_end": "2022-06-14",
-        "train_rows": 105294,
-        "test_rows": 5355,
-        "seconds": 8.5
+        "train_end": "2022-06-07",
+        "test_start": "2022-06-23",
+        "test_end": "2022-09-21",
+        "train_rows": 109341,
+        "test_rows": 5292,
+        "seconds": 8.3
       },
       {
-        "train_end": "2022-05-31",
-        "test_start": "2022-06-15",
-        "test_end": "2022-09-14",
-        "train_rows": 110649,
-        "test_rows": 5355,
+        "train_end": "2022-09-07",
+        "test_start": "2022-09-22",
+        "test_end": "2022-12-20",
+        "train_rows": 114633,
+        "test_rows": 5292,
+        "seconds": 8.8
+      },
+      {
+        "train_end": "2022-12-06",
+        "test_start": "2022-12-21",
+        "test_end": "2023-03-23",
+        "train_rows": 119925,
+        "test_rows": 5292,
         "seconds": 9.1
       },
       {
-        "train_end": "2022-08-30",
-        "test_start": "2022-09-15",
-        "test_end": "2022-12-13",
-        "train_rows": 116004,
-        "test_rows": 5355,
-        "seconds": 9.2
+        "train_end": "2023-03-09",
+        "test_start": "2023-03-24",
+        "test_end": "2023-06-23",
+        "train_rows": 125217,
+        "test_rows": 5292,
+        "seconds": 9.4
       },
       {
-        "train_end": "2022-11-29",
-        "test_start": "2022-12-14",
-        "test_end": "2023-03-16",
-        "train_rows": 121359,
-        "test_rows": 5355,
-        "seconds": 9.6
+        "train_end": "2023-06-08",
+        "test_start": "2023-06-26",
+        "test_end": "2023-09-22",
+        "train_rows": 130509,
+        "test_rows": 5292,
+        "seconds": 9.7
       },
       {
-        "train_end": "2023-03-02",
-        "test_start": "2023-03-17",
-        "test_end": "2023-06-15",
-        "train_rows": 126714,
-        "test_rows": 5355,
-        "seconds": 10.0
-      },
-      {
-        "train_end": "2023-06-01",
-        "test_start": "2023-06-16",
-        "test_end": "2023-09-15",
-        "train_rows": 132069,
-        "test_rows": 5355,
+        "train_end": "2023-09-08",
+        "test_start": "2023-09-25",
+        "test_end": "2023-12-21",
+        "train_rows": 135801,
+        "test_rows": 5292,
         "seconds": 10.2
       },
       {
-        "train_end": "2023-08-31",
-        "test_start": "2023-09-18",
-        "test_end": "2023-12-14",
-        "train_rows": 137424,
-        "test_rows": 5355,
-        "seconds": 10.6
+        "train_end": "2023-12-07",
+        "test_start": "2023-12-22",
+        "test_end": "2024-03-25",
+        "train_rows": 141093,
+        "test_rows": 5292,
+        "seconds": 10.5
       },
       {
-        "train_end": "2023-11-30",
-        "test_start": "2023-12-15",
-        "test_end": "2024-03-18",
-        "train_rows": 142779,
-        "test_rows": 5355,
-        "seconds": 11.1
+        "train_end": "2024-03-11",
+        "test_start": "2024-03-26",
+        "test_end": "2024-06-25",
+        "train_rows": 146385,
+        "test_rows": 5292,
+        "seconds": 10.9
       },
       {
-        "train_end": "2024-03-04",
-        "test_start": "2024-03-19",
-        "test_end": "2024-06-17",
-        "train_rows": 148134,
-        "test_rows": 5355,
-        "seconds": 11.3
+        "train_end": "2024-06-10",
+        "test_start": "2024-06-26",
+        "test_end": "2024-09-24",
+        "train_rows": 151677,
+        "test_rows": 5292,
+        "seconds": 11.2
       },
       {
-        "train_end": "2024-06-03",
-        "test_start": "2024-06-18",
-        "test_end": "2024-09-17",
-        "train_rows": 153489,
-        "test_rows": 5355,
-        "seconds": 11.6
+        "train_end": "2024-09-10",
+        "test_start": "2024-09-25",
+        "test_end": "2024-12-23",
+        "train_rows": 156969,
+        "test_rows": 5292,
+        "seconds": 11.7
       },
       {
-        "train_end": "2024-09-03",
-        "test_start": "2024-09-18",
-        "test_end": "2024-12-16",
-        "train_rows": 158844,
-        "test_rows": 5355,
-        "seconds": 12.0
+        "train_end": "2024-12-09",
+        "test_start": "2024-12-24",
+        "test_end": "2025-03-27",
+        "train_rows": 162261,
+        "test_rows": 5292,
+        "seconds": 11.9
       },
       {
-        "train_end": "2024-12-02",
-        "test_start": "2024-12-17",
-        "test_end": "2025-03-20",
-        "train_rows": 164199,
-        "test_rows": 5355,
+        "train_end": "2025-03-13",
+        "test_start": "2025-03-28",
+        "test_end": "2025-06-27",
+        "train_rows": 167553,
+        "test_rows": 5292,
         "seconds": 12.4
       },
       {
-        "train_end": "2025-03-06",
-        "test_start": "2025-03-21",
-        "test_end": "2025-06-20",
-        "train_rows": 169554,
-        "test_rows": 5355,
-        "seconds": 12.9
+        "train_end": "2025-06-12",
+        "test_start": "2025-06-30",
+        "test_end": "2025-09-26",
+        "train_rows": 172845,
+        "test_rows": 5292,
+        "seconds": 12.8
       },
       {
-        "train_end": "2025-06-05",
-        "test_start": "2025-06-23",
-        "test_end": "2025-09-19",
-        "train_rows": 174909,
-        "test_rows": 5355,
+        "train_end": "2025-09-12",
+        "test_start": "2025-09-29",
+        "test_end": "2025-12-26",
+        "train_rows": 178137,
+        "test_rows": 5292,
         "seconds": 13.2
       },
       {
-        "train_end": "2025-09-05",
-        "test_start": "2025-09-22",
-        "test_end": "2025-12-18",
-        "train_rows": 180264,
-        "test_rows": 5355,
-        "seconds": 13.5
+        "train_end": "2025-12-11",
+        "test_start": "2025-12-29",
+        "test_end": "2026-03-30",
+        "train_rows": 183429,
+        "test_rows": 5292,
+        "seconds": 13.3
       },
       {
-        "train_end": "2025-12-04",
-        "test_start": "2025-12-19",
-        "test_end": "2026-03-23",
-        "train_rows": 185619,
-        "test_rows": 5355,
-        "seconds": 13.9
+        "train_end": "2026-03-16",
+        "test_start": "2026-03-31",
+        "test_end": "2026-06-30",
+        "train_rows": 188721,
+        "test_rows": 5292,
+        "seconds": 13.8
       },
       {
-        "train_end": "2026-03-09",
-        "test_start": "2026-03-24",
-        "test_end": "2026-06-23",
-        "train_rows": 190974,
-        "test_rows": 5355,
+        "train_end": "2026-06-15",
+        "test_start": "2026-07-01",
+        "test_end": "2026-09-29",
+        "train_rows": 194013,
+        "test_rows": 5292,
+        "seconds": 14.2
+      },
+      {
+        "train_end": "2026-09-15",
+        "test_start": "2026-09-30",
+        "test_end": "2026-12-18",
+        "train_rows": 199305,
+        "test_rows": 4788,
         "seconds": 14.5
-      },
-      {
-        "train_end": "2026-06-08",
-        "test_start": "2026-06-24",
-        "test_end": "2026-09-22",
-        "train_rows": 196329,
-        "test_rows": 5355,
-        "seconds": 14.6
-      },
-      {
-        "train_end": "2026-09-08",
-        "test_start": "2026-09-23",
-        "test_end": "2026-12-11",
-        "train_rows": 201684,
-        "test_rows": 4845,
-        "seconds": 15.3
       }
     ],
-    "oos_start": "2020-03-17",
-    "oos_end": "2026-12-11"
+    "oos_start": "2020-03-24",
+    "oos_end": "2026-12-18"
   },
   "metrics": {
     "1d": {
-      "n": 143790,
-      "hit_rate": 0.5205,
-      "always_up_hit_rate": 0.5218,
-      "interval_coverage_80": 0.7933,
+      "n": 142101,
+      "hit_rate": 0.5218,
+      "always_up_hit_rate": 0.5221,
+      "interval_coverage_80": 0.7945,
       "pinball_skill": {
-        "q10": 0.0224,
-        "q50": -0.003,
-        "q90": 0.0293
+        "q10": 0.0207,
+        "q50": -0.0024,
+        "q90": 0.0301
       },
-      "rank_ic_mean": 0.0053,
-      "rank_ic_tstat": 0.9599,
-      "mae_median_vs_zero": -0.0046
+      "rank_ic_mean": 0.0032,
+      "rank_ic_tstat": 0.5772,
+      "mae_median_vs_zero": -0.0016
     },
     "5d": {
-      "n": 143450,
-      "hit_rate": 0.5329,
-      "always_up_hit_rate": 0.5452,
-      "interval_coverage_80": 0.7885,
+      "n": 141765,
+      "hit_rate": 0.5273,
+      "always_up_hit_rate": 0.5435,
+      "interval_coverage_80": 0.7892,
       "pinball_skill": {
-        "q10": 0.0134,
-        "q50": -0.0055,
-        "q90": 0.0313
+        "q10": -0.0011,
+        "q50": -0.0063,
+        "q90": 0.0328
       },
-      "rank_ic_mean": -0.0241,
-      "rank_ic_tstat": -5.0749,
-      "mae_median_vs_zero": 0.0008
+      "rank_ic_mean": -0.0243,
+      "rank_ic_tstat": -4.9864,
+      "mae_median_vs_zero": -0.0054
     },
     "10d": {
-      "n": 143025,
-      "hit_rate": 0.5481,
-      "always_up_hit_rate": 0.5574,
-      "interval_coverage_80": 0.7882,
+      "n": 141345,
+      "hit_rate": 0.5407,
+      "always_up_hit_rate": 0.5554,
+      "interval_coverage_80": 0.7891,
       "pinball_skill": {
-        "q10": 0.0122,
-        "q50": -0.0044,
-        "q90": 0.0324
+        "q10": -0.0069,
+        "q50": -0.0066,
+        "q90": 0.033
       },
-      "rank_ic_mean": -0.0192,
-      "rank_ic_tstat": -3.9951,
-      "mae_median_vs_zero": 0.006
+      "rank_ic_mean": -0.0215,
+      "rank_ic_tstat": -4.3402,
+      "mae_median_vs_zero": -0.0061
     }
   },
   "backtest_5d_quintiles": {
@@ -317,1088 +317,1076 @@
     "cost_bps_per_side": 10.0,
     "rebalances": 338,
     "long_top_quintile": {
-      "cagr": 0.0775,
-      "sharpe": 0.5362,
-      "max_drawdown": -0.2429,
-      "total_return": 0.6493
+      "cagr": 0.1102,
+      "sharpe": 0.6567,
+      "max_drawdown": -0.2784,
+      "total_return": 1.0155
     },
     "long_short_quintiles": {
-      "cagr": -0.2497,
-      "sharpe": -1.5994,
-      "max_drawdown": -0.8736,
-      "total_return": -0.8544
+      "cagr": -0.24,
+      "sharpe": -1.3872,
+      "max_drawdown": -0.8724,
+      "total_return": -0.8412
     },
     "equal_weight_universe": {
-      "cagr": 0.2232,
-      "sharpe": 1.3633,
-      "max_drawdown": -0.2105,
-      "total_return": 2.8614
+      "cagr": 0.2238,
+      "sharpe": 1.3659,
+      "max_drawdown": -0.2109,
+      "total_return": 2.8739
     },
     "equity_curve": [
       {
-        "date": "2020-03-17",
-        "long": 1.0207,
-        "long_short": 1.0616,
-        "universe": 0.9762
+        "date": "2020-03-24",
+        "long": 1.0442,
+        "long_short": 0.9726,
+        "universe": 1.0647
       },
       {
-        "date": "2020-03-31",
-        "long": 1.1177,
-        "long_short": 1.0304,
-        "universe": 1.0689
+        "date": "2020-04-07",
+        "long": 1.1732,
+        "long_short": 1.0339,
+        "universe": 1.1423
       },
       {
-        "date": "2020-04-15",
-        "long": 1.155,
-        "long_short": 1.0166,
-        "universe": 1.1177
+        "date": "2020-04-22",
+        "long": 1.3016,
+        "long_short": 1.122,
+        "universe": 1.2081
       },
       {
-        "date": "2020-04-29",
-        "long": 1.1572,
-        "long_short": 1.0176,
-        "universe": 1.1261
+        "date": "2020-05-06",
+        "long": 1.1198,
+        "long_short": 0.9636,
+        "universe": 1.1383
       },
       {
-        "date": "2020-05-13",
-        "long": 1.1932,
-        "long_short": 1.0006,
-        "universe": 1.1803
+        "date": "2020-05-20",
+        "long": 1.3199,
+        "long_short": 1.0844,
+        "universe": 1.2458
       },
       {
-        "date": "2020-05-28",
-        "long": 1.2668,
-        "long_short": 0.9997,
-        "universe": 1.2626
+        "date": "2020-06-04",
+        "long": 1.3903,
+        "long_short": 1.1877,
+        "universe": 1.2354
       },
       {
-        "date": "2020-06-11",
-        "long": 1.2712,
-        "long_short": 1.0096,
-        "universe": 1.257
+        "date": "2020-06-18",
+        "long": 1.403,
+        "long_short": 1.1404,
+        "universe": 1.2642
       },
       {
-        "date": "2020-06-25",
-        "long": 1.2401,
-        "long_short": 0.9669,
-        "universe": 1.2502
+        "date": "2020-07-02",
+        "long": 1.4139,
+        "long_short": 1.0816,
+        "universe": 1.3005
       },
       {
-        "date": "2020-07-10",
-        "long": 1.2764,
-        "long_short": 0.9609,
-        "universe": 1.2939
+        "date": "2020-07-17",
+        "long": 1.4463,
+        "long_short": 1.1215,
+        "universe": 1.3269
       },
       {
-        "date": "2020-07-24",
-        "long": 1.2458,
-        "long_short": 0.9094,
-        "universe": 1.301
+        "date": "2020-07-31",
+        "long": 1.4935,
+        "long_short": 1.079,
+        "universe": 1.3754
       },
       {
-        "date": "2020-08-07",
-        "long": 1.3308,
-        "long_short": 0.9335,
-        "universe": 1.3619
+        "date": "2020-08-14",
+        "long": 1.4773,
+        "long_short": 1.0149,
+        "universe": 1.3967
       },
       {
-        "date": "2020-08-21",
-        "long": 1.3416,
-        "long_short": 0.8829,
-        "universe": 1.415
+        "date": "2020-08-28",
+        "long": 1.5135,
+        "long_short": 1.0384,
+        "universe": 1.4239
       },
       {
-        "date": "2020-09-04",
-        "long": 1.3159,
-        "long_short": 0.8968,
-        "universe": 1.3798
+        "date": "2020-09-14",
+        "long": 1.4549,
+        "long_short": 1.0131,
+        "universe": 1.377
       },
       {
-        "date": "2020-09-21",
-        "long": 1.2965,
-        "long_short": 0.8907,
-        "universe": 1.3653
+        "date": "2020-09-28",
+        "long": 1.4657,
+        "long_short": 0.9708,
+        "universe": 1.4204
       },
       {
-        "date": "2020-10-05",
-        "long": 1.3384,
-        "long_short": 0.8662,
-        "universe": 1.4277
+        "date": "2020-10-12",
+        "long": 1.461,
+        "long_short": 0.9702,
+        "universe": 1.4264
       },
       {
-        "date": "2020-10-19",
-        "long": 1.2962,
-        "long_short": 0.8836,
-        "universe": 1.3691
+        "date": "2020-10-26",
+        "long": 1.42,
+        "long_short": 0.9662,
+        "universe": 1.3719
       },
       {
-        "date": "2020-11-02",
-        "long": 1.3686,
-        "long_short": 0.8763,
-        "universe": 1.4534
+        "date": "2020-11-09",
+        "long": 1.5877,
+        "long_short": 0.9836,
+        "universe": 1.5343
       },
       {
-        "date": "2020-11-16",
-        "long": 1.4222,
-        "long_short": 0.8862,
-        "universe": 1.4982
+        "date": "2020-11-23",
+        "long": 1.6345,
+        "long_short": 0.9714,
+        "universe": 1.5674
       },
       {
-        "date": "2020-12-01",
-        "long": 1.465,
-        "long_short": 0.8632,
-        "universe": 1.5589
+        "date": "2020-12-08",
+        "long": 1.6461,
+        "long_short": 0.9359,
+        "universe": 1.5994
       },
       {
-        "date": "2020-12-15",
-        "long": 1.4514,
-        "long_short": 0.8625,
-        "universe": 1.5459
+        "date": "2020-12-22",
+        "long": 1.6508,
+        "long_short": 0.9395,
+        "universe": 1.6092
       },
       {
-        "date": "2020-12-30",
-        "long": 1.4691,
-        "long_short": 0.8169,
-        "universe": 1.603
+        "date": "2021-01-07",
+        "long": 1.6386,
+        "long_short": 0.863,
+        "universe": 1.6568
       },
       {
-        "date": "2021-01-14",
-        "long": 1.4505,
-        "long_short": 0.7929,
-        "universe": 1.6127
+        "date": "2021-01-22",
+        "long": 1.61,
+        "long_short": 0.8864,
+        "universe": 1.5984
       },
       {
-        "date": "2021-01-29",
-        "long": 1.4851,
-        "long_short": 0.8056,
-        "universe": 1.6263
+        "date": "2021-02-05",
+        "long": 1.7021,
+        "long_short": 0.8643,
+        "universe": 1.6966
       },
       {
-        "date": "2021-02-12",
-        "long": 1.4735,
-        "long_short": 0.7448,
-        "universe": 1.6451
+        "date": "2021-02-22",
+        "long": 1.6695,
+        "long_short": 0.8185,
+        "universe": 1.6956
       },
       {
-        "date": "2021-03-01",
-        "long": 1.4687,
-        "long_short": 0.7516,
-        "universe": 1.6385
+        "date": "2021-03-08",
+        "long": 1.778,
+        "long_short": 0.8518,
+        "universe": 1.7461
       },
       {
-        "date": "2021-03-15",
-        "long": 1.5843,
-        "long_short": 0.8032,
-        "universe": 1.6911
+        "date": "2021-03-22",
+        "long": 1.8122,
+        "long_short": 0.8718,
+        "universe": 1.7575
       },
       {
-        "date": "2021-03-29",
-        "long": 1.6087,
-        "long_short": 0.7862,
-        "universe": 1.7458
+        "date": "2021-04-06",
+        "long": 1.8422,
+        "long_short": 0.846,
+        "universe": 1.8146
       },
       {
-        "date": "2021-04-13",
-        "long": 1.6286,
-        "long_short": 0.7892,
-        "universe": 1.7594
+        "date": "2021-04-20",
+        "long": 1.8553,
+        "long_short": 0.8643,
+        "universe": 1.8315
       },
       {
-        "date": "2021-04-27",
-        "long": 1.6479,
-        "long_short": 0.7828,
-        "universe": 1.7904
+        "date": "2021-05-04",
+        "long": 1.9052,
+        "long_short": 0.8675,
+        "universe": 1.841
       },
       {
-        "date": "2021-05-11",
-        "long": 1.6428,
-        "long_short": 0.7817,
-        "universe": 1.7845
+        "date": "2021-05-18",
+        "long": 1.923,
+        "long_short": 0.8783,
+        "universe": 1.8584
       },
       {
-        "date": "2021-05-25",
-        "long": 1.6574,
-        "long_short": 0.7764,
-        "universe": 1.8271
+        "date": "2021-06-02",
+        "long": 1.906,
+        "long_short": 0.8655,
+        "universe": 1.8769
       },
       {
-        "date": "2021-06-09",
-        "long": 1.652,
-        "long_short": 0.7782,
-        "universe": 1.8256
+        "date": "2021-06-16",
+        "long": 1.892,
+        "long_short": 0.8579,
+        "universe": 1.879
       },
       {
-        "date": "2021-06-23",
-        "long": 1.6794,
-        "long_short": 0.7695,
-        "universe": 1.8594
+        "date": "2021-06-30",
+        "long": 1.9449,
+        "long_short": 0.8715,
+        "universe": 1.9054
       },
       {
-        "date": "2021-07-08",
-        "long": 1.723,
-        "long_short": 0.7912,
-        "universe": 1.8693
+        "date": "2021-07-15",
+        "long": 1.9724,
+        "long_short": 0.8683,
+        "universe": 1.9236
       },
       {
-        "date": "2021-07-22",
-        "long": 1.7471,
-        "long_short": 0.7842,
-        "universe": 1.899
+        "date": "2021-07-29",
+        "long": 1.99,
+        "long_short": 0.8578,
+        "universe": 1.9544
       },
       {
-        "date": "2021-08-05",
-        "long": 1.747,
-        "long_short": 0.7688,
-        "universe": 1.9256
+        "date": "2021-08-12",
+        "long": 2.0189,
+        "long_short": 0.8781,
+        "universe": 1.9502
       },
       {
-        "date": "2021-08-19",
+        "date": "2021-08-26",
+        "long": 2.0608,
+        "long_short": 0.8823,
+        "universe": 2.0016
+      },
+      {
+        "date": "2021-09-10",
+        "long": 2.0105,
+        "long_short": 0.8805,
+        "universe": 1.9569
+      },
+      {
+        "date": "2021-09-24",
+        "long": 1.9716,
+        "long_short": 0.8749,
+        "universe": 1.9476
+      },
+      {
+        "date": "2021-10-08",
+        "long": 1.9837,
+        "long_short": 0.8543,
+        "universe": 1.9958
+      },
+      {
+        "date": "2021-10-22",
+        "long": 1.9693,
+        "long_short": 0.8165,
+        "universe": 2.039
+      },
+      {
+        "date": "2021-11-05",
+        "long": 1.9914,
+        "long_short": 0.8041,
+        "universe": 2.0776
+      },
+      {
+        "date": "2021-11-19",
+        "long": 1.9661,
+        "long_short": 0.7775,
+        "universe": 2.0453
+      },
+      {
+        "date": "2021-12-06",
+        "long": 2.0047,
+        "long_short": 0.8042,
+        "universe": 2.0502
+      },
+      {
+        "date": "2021-12-20",
+        "long": 2.0848,
+        "long_short": 0.821,
+        "universe": 2.1096
+      },
+      {
+        "date": "2022-01-04",
+        "long": 2.1039,
+        "long_short": 0.8367,
+        "universe": 2.1168
+      },
+      {
+        "date": "2022-01-19",
+        "long": 1.9477,
+        "long_short": 0.8273,
+        "universe": 1.9765
+      },
+      {
+        "date": "2022-02-02",
+        "long": 1.9654,
+        "long_short": 0.7955,
+        "universe": 2.077
+      },
+      {
+        "date": "2022-02-16",
+        "long": 1.8528,
+        "long_short": 0.7956,
+        "universe": 1.9505
+      },
+      {
+        "date": "2022-03-03",
+        "long": 1.8273,
+        "long_short": 0.7774,
+        "universe": 1.9451
+      },
+      {
+        "date": "2022-03-17",
+        "long": 1.9304,
+        "long_short": 0.7839,
+        "universe": 2.0498
+      },
+      {
+        "date": "2022-03-31",
+        "long": 1.8985,
+        "long_short": 0.7574,
+        "universe": 2.0303
+      },
+      {
+        "date": "2022-04-14",
+        "long": 1.8011,
+        "long_short": 0.7633,
+        "universe": 1.9415
+      },
+      {
+        "date": "2022-04-29",
         "long": 1.7543,
-        "long_short": 0.7705,
-        "universe": 1.9255
+        "long_short": 0.7827,
+        "universe": 1.8815
       },
       {
-        "date": "2021-09-02",
-        "long": 1.7475,
-        "long_short": 0.7782,
-        "universe": 1.9139
+        "date": "2022-05-13",
+        "long": 1.6573,
+        "long_short": 0.7594,
+        "universe": 1.7916
       },
       {
-        "date": "2021-09-17",
-        "long": 1.7403,
-        "long_short": 0.7707,
-        "universe": 1.9261
+        "date": "2022-05-27",
+        "long": 1.7325,
+        "long_short": 0.7412,
+        "universe": 1.903
       },
       {
-        "date": "2021-10-01",
-        "long": 1.7167,
-        "long_short": 0.765,
-        "universe": 1.9145
+        "date": "2022-06-13",
+        "long": 1.5784,
+        "long_short": 0.7335,
+        "universe": 1.7449
       },
       {
-        "date": "2021-10-15",
-        "long": 1.7182,
-        "long_short": 0.7302,
-        "universe": 1.9739
+        "date": "2022-06-28",
+        "long": 1.6234,
+        "long_short": 0.7588,
+        "universe": 1.7684
       },
       {
-        "date": "2021-10-29",
-        "long": 1.7125,
-        "long_short": 0.7003,
-        "universe": 2.0291
+        "date": "2022-07-13",
+        "long": 1.7302,
+        "long_short": 0.7691,
+        "universe": 1.8388
       },
       {
-        "date": "2021-11-12",
-        "long": 1.6721,
-        "long_short": 0.679,
+        "date": "2022-07-27",
+        "long": 1.741,
+        "long_short": 0.7175,
+        "universe": 1.9122
+      },
+      {
+        "date": "2022-08-10",
+        "long": 1.7752,
+        "long_short": 0.7202,
+        "universe": 1.9674
+      },
+      {
+        "date": "2022-08-24",
+        "long": 1.6773,
+        "long_short": 0.7523,
+        "universe": 1.8265
+      },
+      {
+        "date": "2022-09-08",
+        "long": 1.6428,
+        "long_short": 0.7495,
+        "universe": 1.8
+      },
+      {
+        "date": "2022-09-22",
+        "long": 1.5314,
+        "long_short": 0.7474,
+        "universe": 1.6818
+      },
+      {
+        "date": "2022-10-06",
+        "long": 1.5367,
+        "long_short": 0.7449,
+        "universe": 1.7125
+      },
+      {
+        "date": "2022-10-20",
+        "long": 1.6011,
+        "long_short": 0.7169,
+        "universe": 1.8144
+      },
+      {
+        "date": "2022-11-03",
+        "long": 1.7172,
+        "long_short": 0.7115,
+        "universe": 1.9098
+      },
+      {
+        "date": "2022-11-17",
+        "long": 1.7439,
+        "long_short": 0.7042,
+        "universe": 1.9516
+      },
+      {
+        "date": "2022-12-02",
+        "long": 1.7395,
+        "long_short": 0.7243,
+        "universe": 1.916
+      },
+      {
+        "date": "2022-12-16",
+        "long": 1.716,
+        "long_short": 0.7435,
+        "universe": 1.8842
+      },
+      {
+        "date": "2023-01-03",
+        "long": 1.713,
+        "long_short": 0.6831,
+        "universe": 1.9453
+      },
+      {
+        "date": "2023-01-18",
+        "long": 1.7206,
+        "long_short": 0.6356,
+        "universe": 1.9769
+      },
+      {
+        "date": "2023-02-01",
+        "long": 1.7107,
+        "long_short": 0.5829,
+        "universe": 2.0149
+      },
+      {
+        "date": "2023-02-15",
+        "long": 1.6865,
+        "long_short": 0.5932,
+        "universe": 1.9747
+      },
+      {
+        "date": "2023-03-02",
+        "long": 1.6344,
+        "long_short": 0.5838,
+        "universe": 1.9276
+      },
+      {
+        "date": "2023-03-16",
+        "long": 1.6322,
+        "long_short": 0.562,
+        "universe": 1.9355
+      },
+      {
+        "date": "2023-03-30",
+        "long": 1.7197,
+        "long_short": 0.5868,
         "universe": 2.0026
       },
       {
-        "date": "2021-11-29",
-        "long": 1.6748,
-        "long_short": 0.7057,
-        "universe": 1.9726
+        "date": "2023-04-14",
+        "long": 1.7167,
+        "long_short": 0.581,
+        "universe": 2.0288
       },
       {
-        "date": "2021-12-13",
-        "long": 1.689,
-        "long_short": 0.7185,
-        "universe": 1.9632
+        "date": "2023-04-28",
+        "long": 1.6576,
+        "long_short": 0.5655,
+        "universe": 2.002
       },
       {
-        "date": "2021-12-28",
-        "long": 1.8021,
-        "long_short": 0.7494,
+        "date": "2023-05-12",
+        "long": 1.648,
+        "long_short": 0.546,
+        "universe": 2.0358
+      },
+      {
+        "date": "2023-05-26",
+        "long": 1.6439,
+        "long_short": 0.5113,
         "universe": 2.072
       },
       {
-        "date": "2022-01-11",
-        "long": 1.7157,
-        "long_short": 0.7392,
-        "universe": 1.9903
+        "date": "2023-06-12",
+        "long": 1.6712,
+        "long_short": 0.4859,
+        "universe": 2.1376
       },
       {
-        "date": "2022-01-26",
-        "long": 1.6448,
-        "long_short": 0.6817,
-        "universe": 2.0128
+        "date": "2023-06-27",
+        "long": 1.6862,
+        "long_short": 0.4894,
+        "universe": 2.1647
       },
       {
-        "date": "2022-02-09",
-        "long": 1.6141,
-        "long_short": 0.6924,
-        "universe": 1.9786
+        "date": "2023-07-12",
+        "long": 1.6699,
+        "long_short": 0.4589,
+        "universe": 2.221
       },
       {
-        "date": "2022-02-24",
-        "long": 1.5665,
-        "long_short": 0.6923,
-        "universe": 1.9357
+        "date": "2023-07-26",
+        "long": 1.723,
+        "long_short": 0.4814,
+        "universe": 2.2246
       },
       {
-        "date": "2022-03-10",
-        "long": 1.6015,
-        "long_short": 0.6975,
-        "universe": 1.9598
+        "date": "2023-08-09",
+        "long": 1.6982,
+        "long_short": 0.4945,
+        "universe": 2.183
       },
       {
-        "date": "2022-03-24",
-        "long": 1.6021,
-        "long_short": 0.6797,
-        "universe": 1.9885
+        "date": "2023-08-23",
+        "long": 1.7064,
+        "long_short": 0.4854,
+        "universe": 2.2269
       },
       {
-        "date": "2022-04-07",
-        "long": 1.6042,
-        "long_short": 0.6925,
-        "universe": 1.946
+        "date": "2023-09-07",
+        "long": 1.685,
+        "long_short": 0.4803,
+        "universe": 2.2234
       },
       {
-        "date": "2022-04-22",
-        "long": 1.4992,
-        "long_short": 0.7066,
-        "universe": 1.8213
+        "date": "2023-09-21",
+        "long": 1.6269,
+        "long_short": 0.4889,
+        "universe": 2.1338
       },
       {
-        "date": "2022-05-06",
-        "long": 1.4827,
-        "long_short": 0.6987,
-        "universe": 1.7924
+        "date": "2023-10-05",
+        "long": 1.636,
+        "long_short": 0.476,
+        "universe": 2.1411
       },
       {
-        "date": "2022-05-20",
-        "long": 1.5248,
-        "long_short": 0.6781,
-        "universe": 1.8641
+        "date": "2023-10-19",
+        "long": 1.5784,
+        "long_short": 0.4752,
+        "universe": 2.0608
       },
       {
-        "date": "2022-06-06",
-        "long": 1.3893,
-        "long_short": 0.6774,
-        "universe": 1.6919
+        "date": "2023-11-02",
+        "long": 1.6494,
+        "long_short": 0.482,
+        "universe": 2.1616
       },
       {
-        "date": "2022-06-21",
-        "long": 1.4302,
-        "long_short": 0.6886,
-        "universe": 1.7194
+        "date": "2023-11-16",
+        "long": 1.7522,
+        "long_short": 0.4965,
+        "universe": 2.2706
       },
       {
-        "date": "2022-07-06",
-        "long": 1.4255,
-        "long_short": 0.7177,
-        "universe": 1.7066
+        "date": "2023-12-01",
+        "long": 1.7542,
+        "long_short": 0.4943,
+        "universe": 2.2937
       },
       {
-        "date": "2022-07-20",
-        "long": 1.5159,
-        "long_short": 0.7107,
-        "universe": 1.8111
+        "date": "2023-12-15",
+        "long": 1.7602,
+        "long_short": 0.4634,
+        "universe": 2.3824
       },
       {
-        "date": "2022-08-03",
-        "long": 1.5231,
-        "long_short": 0.6724,
-        "universe": 1.8775
+        "date": "2024-01-02",
+        "long": 1.7584,
+        "long_short": 0.4667,
+        "universe": 2.3892
       },
       {
-        "date": "2022-08-17",
-        "long": 1.5136,
-        "long_short": 0.6941,
-        "universe": 1.8568
+        "date": "2024-01-17",
+        "long": 1.7851,
+        "long_short": 0.454,
+        "universe": 2.4359
       },
       {
-        "date": "2022-08-31",
-        "long": 1.4751,
-        "long_short": 0.7096,
-        "universe": 1.7978
+        "date": "2024-01-31",
+        "long": 1.8383,
+        "long_short": 0.4481,
+        "universe": 2.497
       },
       {
-        "date": "2022-09-15",
-        "long": 1.4072,
-        "long_short": 0.7206,
-        "universe": 1.6889
+        "date": "2024-02-14",
+        "long": 1.8613,
+        "long_short": 0.4387,
+        "universe": 2.5463
       },
       {
-        "date": "2022-09-29",
-        "long": 1.3881,
-        "long_short": 0.6973,
-        "universe": 1.6846
+        "date": "2024-02-29",
+        "long": 1.8584,
+        "long_short": 0.4175,
+        "universe": 2.5854
       },
       {
-        "date": "2022-10-13",
-        "long": 1.3701,
-        "long_short": 0.6851,
-        "universe": 1.6783
+        "date": "2024-03-14",
+        "long": 1.8817,
+        "long_short": 0.4253,
+        "universe": 2.6267
       },
       {
-        "date": "2022-10-27",
-        "long": 1.3757,
-        "long_short": 0.6497,
-        "universe": 1.7424
+        "date": "2024-03-28",
+        "long": 1.8776,
+        "long_short": 0.428,
+        "universe": 2.5929
       },
       {
-        "date": "2022-11-10",
-        "long": 1.4901,
-        "long_short": 0.6524,
-        "universe": 1.8579
+        "date": "2024-04-12",
+        "long": 1.822,
+        "long_short": 0.4322,
+        "universe": 2.5106
       },
       {
-        "date": "2022-11-25",
-        "long": 1.5612,
-        "long_short": 0.6625,
-        "universe": 1.9248
+        "date": "2024-04-26",
+        "long": 1.9027,
+        "long_short": 0.4334,
+        "universe": 2.5829
       },
       {
-        "date": "2022-12-09",
-        "long": 1.5138,
-        "long_short": 0.6848,
-        "universe": 1.8276
+        "date": "2024-05-10",
+        "long": 1.9363,
+        "long_short": 0.4168,
+        "universe": 2.671
       },
       {
-        "date": "2022-12-23",
-        "long": 1.5136,
-        "long_short": 0.7041,
-        "universe": 1.836
+        "date": "2024-05-24",
+        "long": 1.8843,
+        "long_short": 0.3943,
+        "universe": 2.6348
       },
       {
-        "date": "2023-01-10",
-        "long": 1.4811,
-        "long_short": 0.62,
-        "universe": 1.8819
+        "date": "2024-06-10",
+        "long": 1.894,
+        "long_short": 0.3717,
+        "universe": 2.6793
       },
       {
-        "date": "2023-01-25",
-        "long": 1.5236,
-        "long_short": 0.5693,
-        "universe": 1.9718
+        "date": "2024-06-25",
+        "long": 1.8951,
+        "long_short": 0.3662,
+        "universe": 2.7076
       },
       {
-        "date": "2023-02-08",
-        "long": 1.5156,
-        "long_short": 0.5457,
-        "universe": 1.9823
+        "date": "2024-07-10",
+        "long": 1.9692,
+        "long_short": 0.3721,
+        "universe": 2.7866
       },
       {
-        "date": "2023-02-23",
-        "long": 1.47,
-        "long_short": 0.563,
-        "universe": 1.9147
+        "date": "2024-07-24",
+        "long": 1.9748,
+        "long_short": 0.3771,
+        "universe": 2.7886
       },
       {
-        "date": "2023-03-09",
-        "long": 1.4526,
-        "long_short": 0.5518,
-        "universe": 1.8899
+        "date": "2024-08-07",
+        "long": 1.9774,
+        "long_short": 0.3958,
+        "universe": 2.7572
       },
       {
-        "date": "2023-03-23",
-        "long": 1.4716,
-        "long_short": 0.5461,
-        "universe": 1.9314
+        "date": "2024-08-21",
+        "long": 2.0236,
+        "long_short": 0.3839,
+        "universe": 2.8363
       },
       {
-        "date": "2023-04-06",
-        "long": 1.5182,
-        "long_short": 0.562,
-        "universe": 1.9752
+        "date": "2024-09-05",
+        "long": 2.0053,
+        "long_short": 0.367,
+        "universe": 2.845
       },
       {
-        "date": "2023-04-21",
-        "long": 1.495,
-        "long_short": 0.5488,
-        "universe": 1.9801
+        "date": "2024-09-19",
+        "long": 2.0404,
+        "long_short": 0.362,
+        "universe": 2.9246
       },
       {
-        "date": "2023-05-05",
-        "long": 1.452,
-        "long_short": 0.5451,
-        "universe": 1.9425
+        "date": "2024-10-03",
+        "long": 2.0417,
+        "long_short": 0.3538,
+        "universe": 2.9448
       },
       {
-        "date": "2023-05-19",
-        "long": 1.4609,
-        "long_short": 0.5047,
-        "universe": 1.9849
+        "date": "2024-10-17",
+        "long": 2.0611,
+        "long_short": 0.3552,
+        "universe": 2.9498
       },
       {
-        "date": "2023-06-05",
-        "long": 1.4859,
-        "long_short": 0.4767,
-        "universe": 2.0618
+        "date": "2024-10-31",
+        "long": 2.0787,
+        "long_short": 0.3361,
+        "universe": 3.0417
       },
       {
-        "date": "2023-06-20",
-        "long": 1.4946,
-        "long_short": 0.4778,
-        "universe": 2.0734
+        "date": "2024-11-14",
+        "long": 2.086,
+        "long_short": 0.3278,
+        "universe": 3.0414
       },
       {
-        "date": "2023-07-05",
-        "long": 1.5044,
-        "long_short": 0.464,
-        "universe": 2.1206
+        "date": "2024-11-29",
+        "long": 2.0893,
+        "long_short": 0.3184,
+        "universe": 3.0871
       },
       {
-        "date": "2023-07-19",
-        "long": 1.5406,
-        "long_short": 0.4661,
-        "universe": 2.1752
+        "date": "2024-12-13",
+        "long": 2.0346,
+        "long_short": 0.3167,
+        "universe": 2.9737
       },
       {
-        "date": "2023-08-02",
-        "long": 1.5172,
-        "long_short": 0.4646,
-        "universe": 2.153
+        "date": "2024-12-30",
+        "long": 2.0146,
+        "long_short": 0.3169,
+        "universe": 2.9616
       },
       {
-        "date": "2023-08-16",
-        "long": 1.5009,
-        "long_short": 0.4623,
-        "universe": 2.127
+        "date": "2025-01-15",
+        "long": 2.1085,
+        "long_short": 0.3147,
+        "universe": 3.1026
       },
       {
-        "date": "2023-08-30",
-        "long": 1.4867,
-        "long_short": 0.4524,
-        "universe": 2.1347
+        "date": "2025-01-30",
+        "long": 2.1251,
+        "long_short": 0.3201,
+        "universe": 3.1092
       },
       {
-        "date": "2023-09-14",
-        "long": 1.4869,
-        "long_short": 0.4809,
-        "universe": 2.0867
+        "date": "2025-02-13",
+        "long": 2.0622,
+        "long_short": 0.3052,
+        "universe": 3.1004
       },
       {
-        "date": "2023-09-28",
-        "long": 1.4391,
-        "long_short": 0.4561,
-        "universe": 2.042
+        "date": "2025-02-28",
+        "long": 2.0358,
+        "long_short": 0.3134,
+        "universe": 3.0467
       },
       {
-        "date": "2023-10-12",
-        "long": 1.4644,
-        "long_short": 0.4555,
-        "universe": 2.066
+        "date": "2025-03-14",
+        "long": 1.9535,
+        "long_short": 0.2931,
+        "universe": 3.0023
       },
       {
-        "date": "2023-10-26",
-        "long": 1.5057,
-        "long_short": 0.4627,
-        "universe": 2.0949
+        "date": "2025-03-28",
+        "long": 1.7477,
+        "long_short": 0.2955,
+        "universe": 2.7086
       },
       {
-        "date": "2023-11-09",
-        "long": 1.5691,
-        "long_short": 0.4685,
-        "universe": 2.1821
+        "date": "2025-04-11",
+        "long": 1.7883,
+        "long_short": 0.3031,
+        "universe": 2.7774
       },
       {
-        "date": "2023-11-24",
-        "long": 1.6022,
-        "long_short": 0.4713,
-        "universe": 2.2389
+        "date": "2025-04-28",
+        "long": 1.9358,
+        "long_short": 0.3001,
+        "universe": 3.0075
       },
       {
-        "date": "2023-12-08",
-        "long": 1.5991,
-        "long_short": 0.4446,
-        "universe": 2.3018
+        "date": "2025-05-12",
+        "long": 2.0841,
+        "long_short": 0.311,
+        "universe": 3.1499
       },
       {
-        "date": "2023-12-22",
-        "long": 1.617,
-        "long_short": 0.4514,
-        "universe": 2.3283
+        "date": "2025-05-27",
+        "long": 2.0761,
+        "long_short": 0.3047,
+        "universe": 3.1537
       },
       {
-        "date": "2024-01-09",
-        "long": 1.5903,
-        "long_short": 0.4485,
-        "universe": 2.309
-      },
-      {
-        "date": "2024-01-24",
-        "long": 1.6392,
-        "long_short": 0.4436,
-        "universe": 2.3778
-      },
-      {
-        "date": "2024-02-07",
-        "long": 1.637,
-        "long_short": 0.425,
-        "universe": 2.4367
-      },
-      {
-        "date": "2024-02-22",
-        "long": 1.6753,
-        "long_short": 0.4221,
-        "universe": 2.4889
-      },
-      {
-        "date": "2024-03-07",
-        "long": 1.6625,
-        "long_short": 0.4187,
-        "universe": 2.5112
-      },
-      {
-        "date": "2024-03-21",
-        "long": 1.708,
-        "long_short": 0.4233,
-        "universe": 2.5629
-      },
-      {
-        "date": "2024-04-05",
-        "long": 1.6655,
-        "long_short": 0.4206,
-        "universe": 2.4709
-      },
-      {
-        "date": "2024-04-19",
-        "long": 1.6787,
-        "long_short": 0.4189,
-        "universe": 2.4936
-      },
-      {
-        "date": "2024-05-03",
-        "long": 1.702,
-        "long_short": 0.4118,
-        "universe": 2.5604
-      },
-      {
-        "date": "2024-05-17",
-        "long": 1.681,
-        "long_short": 0.3912,
-        "universe": 2.5748
-      },
-      {
-        "date": "2024-06-03",
-        "long": 1.6849,
-        "long_short": 0.3812,
-        "universe": 2.5844
-      },
-      {
-        "date": "2024-06-17",
-        "long": 1.6901,
-        "long_short": 0.374,
-        "universe": 2.6216
-      },
-      {
-        "date": "2024-07-02",
-        "long": 1.7035,
-        "long_short": 0.354,
-        "universe": 2.6704
-      },
-      {
-        "date": "2024-07-17",
-        "long": 1.7224,
-        "long_short": 0.378,
-        "universe": 2.642
-      },
-      {
-        "date": "2024-07-31",
-        "long": 1.705,
-        "long_short": 0.4002,
-        "universe": 2.5663
-      },
-      {
-        "date": "2024-08-14",
-        "long": 1.8197,
-        "long_short": 0.3785,
-        "universe": 2.7551
-      },
-      {
-        "date": "2024-08-28",
-        "long": 1.781,
-        "long_short": 0.3699,
-        "universe": 2.7348
-      },
-      {
-        "date": "2024-09-12",
-        "long": 1.7705,
-        "long_short": 0.3486,
-        "universe": 2.8239
-      },
-      {
-        "date": "2024-09-26",
-        "long": 1.7743,
-        "long_short": 0.3513,
-        "universe": 2.8279
-      },
-      {
-        "date": "2024-10-10",
-        "long": 1.7985,
-        "long_short": 0.346,
-        "universe": 2.8956
-      },
-      {
-        "date": "2024-10-24",
-        "long": 1.7733,
-        "long_short": 0.3451,
-        "universe": 2.8343
-      },
-      {
-        "date": "2024-11-07",
-        "long": 1.784,
-        "long_short": 0.315,
-        "universe": 2.948
-      },
-      {
-        "date": "2024-11-21",
-        "long": 1.8242,
-        "long_short": 0.3093,
-        "universe": 3.0072
-      },
-      {
-        "date": "2024-12-06",
-        "long": 1.7629,
-        "long_short": 0.2962,
-        "universe": 2.9618
-      },
-      {
-        "date": "2024-12-20",
-        "long": 1.7313,
-        "long_short": 0.2977,
-        "universe": 2.8837
-      },
-      {
-        "date": "2025-01-07",
-        "long": 1.7578,
-        "long_short": 0.3023,
-        "universe": 2.9154
-      },
-      {
-        "date": "2025-01-23",
-        "long": 1.783,
+        "date": "2025-06-10",
+        "long": 2.0729,
         "long_short": 0.2923,
-        "universe": 3.0229
+        "universe": 3.1688
       },
       {
-        "date": "2025-02-06",
-        "long": 1.7927,
-        "long_short": 0.2936,
-        "universe": 3.0465
+        "date": "2025-06-25",
+        "long": 2.1937,
+        "long_short": 0.2948,
+        "universe": 3.3146
       },
       {
-        "date": "2025-02-21",
-        "long": 1.7604,
-        "long_short": 0.3005,
-        "universe": 3.0288
+        "date": "2025-07-10",
+        "long": 2.1865,
+        "long_short": 0.2862,
+        "universe": 3.3247
       },
       {
-        "date": "2025-03-07",
-        "long": 1.6286,
-        "long_short": 0.2767,
-        "universe": 2.8941
+        "date": "2025-07-24",
+        "long": 2.1787,
+        "long_short": 0.2899,
+        "universe": 3.2917
       },
       {
-        "date": "2025-03-21",
-        "long": 1.5941,
-        "long_short": 0.2679,
-        "universe": 2.8981
+        "date": "2025-08-07",
+        "long": 2.2257,
+        "long_short": 0.2844,
+        "universe": 3.3653
       },
       {
-        "date": "2025-04-04",
-        "long": 1.5145,
-        "long_short": 0.2598,
-        "universe": 2.7687
+        "date": "2025-08-21",
+        "long": 2.2649,
+        "long_short": 0.2896,
+        "universe": 3.3953
       },
       {
-        "date": "2025-04-21",
-        "long": 1.5994,
-        "long_short": 0.2615,
-        "universe": 2.8712
+        "date": "2025-09-05",
+        "long": 2.2512,
+        "long_short": 0.2772,
+        "universe": 3.4087
       },
       {
-        "date": "2025-05-05",
-        "long": 1.6799,
-        "long_short": 0.2672,
-        "universe": 3.0158
+        "date": "2025-09-19",
+        "long": 2.3244,
+        "long_short": 0.2769,
+        "universe": 3.4655
       },
       {
-        "date": "2025-05-19",
-        "long": 1.7049,
-        "long_short": 0.2651,
-        "universe": 3.0503
+        "date": "2025-10-03",
+        "long": 2.2757,
+        "long_short": 0.2695,
+        "universe": 3.4237
       },
       {
-        "date": "2025-06-03",
-        "long": 1.72,
-        "long_short": 0.2559,
-        "universe": 3.1168
+        "date": "2025-10-17",
+        "long": 2.3807,
+        "long_short": 0.2687,
+        "universe": 3.5454
       },
       {
-        "date": "2025-06-17",
-        "long": 1.7394,
-        "long_short": 0.2537,
-        "universe": 3.1377
+        "date": "2025-10-31",
+        "long": 2.3351,
+        "long_short": 0.2656,
+        "universe": 3.4948
       },
       {
-        "date": "2025-07-02",
-        "long": 1.8029,
-        "long_short": 0.2545,
-        "universe": 3.2457
+        "date": "2025-11-14",
+        "long": 2.3162,
+        "long_short": 0.2699,
+        "universe": 3.461
       },
       {
-        "date": "2025-07-17",
-        "long": 1.808,
-        "long_short": 0.251,
-        "universe": 3.2617
+        "date": "2025-12-01",
+        "long": 2.3466,
+        "long_short": 0.2647,
+        "universe": 3.5617
       },
       {
-        "date": "2025-07-31",
-        "long": 1.7905,
-        "long_short": 0.2513,
-        "universe": 3.2049
+        "date": "2025-12-15",
+        "long": 2.3889,
+        "long_short": 0.2725,
+        "universe": 3.6207
       },
       {
-        "date": "2025-08-14",
-        "long": 1.8341,
-        "long_short": 0.2499,
-        "universe": 3.2627
+        "date": "2025-12-30",
+        "long": 2.3786,
+        "long_short": 0.262,
+        "universe": 3.6519
       },
       {
-        "date": "2025-08-28",
-        "long": 1.8425,
-        "long_short": 0.2499,
-        "universe": 3.2839
+        "date": "2026-01-14",
+        "long": 2.3649,
+        "long_short": 0.2443,
+        "universe": 3.7243
       },
       {
-        "date": "2025-09-12",
-        "long": 1.8412,
-        "long_short": 0.2307,
-        "universe": 3.3605
+        "date": "2026-01-29",
+        "long": 2.2711,
+        "long_short": 0.228,
+        "universe": 3.693
       },
       {
-        "date": "2025-09-26",
-        "long": 1.8861,
-        "long_short": 0.2295,
-        "universe": 3.4054
+        "date": "2026-02-12",
+        "long": 2.2697,
+        "long_short": 0.217,
+        "universe": 3.75
       },
       {
-        "date": "2025-10-10",
-        "long": 1.8631,
-        "long_short": 0.2295,
-        "universe": 3.3875
+        "date": "2026-02-27",
+        "long": 2.1877,
+        "long_short": 0.2111,
+        "universe": 3.7018
       },
       {
-        "date": "2025-10-24",
-        "long": 1.8936,
-        "long_short": 0.2263,
-        "universe": 3.4302
+        "date": "2026-03-13",
+        "long": 2.0923,
+        "long_short": 0.2129,
+        "universe": 3.5529
       },
       {
-        "date": "2025-11-07",
-        "long": 1.8866,
-        "long_short": 0.2286,
-        "universe": 3.4137
+        "date": "2026-03-27",
+        "long": 2.1081,
+        "long_short": 0.2121,
+        "universe": 3.6081
       },
       {
-        "date": "2025-11-21",
-        "long": 1.8746,
-        "long_short": 0.227,
-        "universe": 3.4288
+        "date": "2026-04-13",
+        "long": 2.1293,
+        "long_short": 0.1894,
+        "universe": 3.7648
       },
       {
-        "date": "2025-12-08",
-        "long": 1.8916,
-        "long_short": 0.2242,
-        "universe": 3.505
+        "date": "2026-04-27",
+        "long": 2.0944,
+        "long_short": 0.1842,
+        "universe": 3.7356
       },
       {
-        "date": "2025-12-22",
-        "long": 1.9165,
-        "long_short": 0.2253,
-        "universe": 3.5235
+        "date": "2026-05-11",
+        "long": 2.0792,
+        "long_short": 0.1753,
+        "universe": 3.7909
       },
       {
-        "date": "2026-01-07",
-        "long": 1.914,
-        "long_short": 0.2138,
-        "universe": 3.6094
+        "date": "2026-05-26",
+        "long": 2.1009,
+        "long_short": 0.164,
+        "universe": 3.8649
       },
       {
-        "date": "2026-01-22",
-        "long": 1.9052,
-        "long_short": 0.2071,
-        "universe": 3.5996
+        "date": "2026-06-09",
+        "long": 2.1503,
+        "long_short": 0.1797,
+        "universe": 3.8926
       },
       {
-        "date": "2026-02-05",
-        "long": 1.7841,
-        "long_short": 0.187,
-        "universe": 3.6069
+        "date": "2026-06-24",
+        "long": 2.1187,
+        "long_short": 0.1728,
+        "universe": 3.8563
       },
       {
-        "date": "2026-02-20",
-        "long": 1.7857,
-        "long_short": 0.1846,
-        "universe": 3.6525
+        "date": "2026-07-09",
+        "long": 2.1412,
+        "long_short": 0.1675,
+        "universe": 3.9084
       },
       {
-        "date": "2026-03-06",
-        "long": 1.6695,
-        "long_short": 0.1807,
-        "universe": 3.5056
+        "date": "2026-07-23",
+        "long": 2.1027,
+        "long_short": 0.1645,
+        "universe": 3.8954
       },
       {
-        "date": "2026-03-20",
-        "long": 1.6205,
-        "long_short": 0.1791,
-        "universe": 3.4007
+        "date": "2026-08-06",
+        "long": 2.2044,
+        "long_short": 0.1623,
+        "universe": 4.0889
       },
       {
-        "date": "2026-04-06",
-        "long": 1.6701,
-        "long_short": 0.1739,
-        "universe": 3.588
+        "date": "2026-08-20",
+        "long": 2.1732,
+        "long_short": 0.1586,
+        "universe": 4.042
       },
       {
-        "date": "2026-04-20",
-        "long": 1.6473,
-        "long_short": 0.1598,
-        "universe": 3.6031
+        "date": "2026-09-03",
+        "long": 2.154,
+        "long_short": 0.1629,
+        "universe": 3.9705
       },
       {
-        "date": "2026-05-04",
-        "long": 1.6221,
-        "long_short": 0.1464,
-        "universe": 3.672
-      },
-      {
-        "date": "2026-05-18",
-        "long": 1.6839,
-        "long_short": 0.1502,
-        "universe": 3.7275
-      },
-      {
-        "date": "2026-06-02",
-        "long": 1.6838,
-        "long_short": 0.1534,
-        "universe": 3.7291
-      },
-      {
-        "date": "2026-06-16",
-        "long": 1.6435,
-        "long_short": 0.1524,
-        "universe": 3.6979
-      },
-      {
-        "date": "2026-07-01",
-        "long": 1.6676,
-        "long_short": 0.1498,
-        "universe": 3.7767
-      },
-      {
-        "date": "2026-07-16",
-        "long": 1.6527,
-        "long_short": 0.1492,
-        "universe": 3.7401
-      },
-      {
-        "date": "2026-07-30",
-        "long": 1.7581,
-        "long_short": 0.1493,
-        "universe": 3.9139
-      },
-      {
-        "date": "2026-08-13",
-        "long": 1.6819,
-        "long_short": 0.1385,
-        "universe": 3.9137
-      },
-      {
-        "date": "2026-08-27",
-        "long": 1.6807,
-        "long_short": 0.1354,
+        "date": "2026-09-18",
+        "long": 2.0985,
+        "long_short": 0.1587,
         "universe": 3.9316
       },
       {
-        "date": "2026-09-11",
-        "long": 1.6572,
-        "long_short": 0.1403,
-        "universe": 3.816
+        "date": "2026-10-02",
+        "long": 2.099,
+        "long_short": 0.1601,
+        "universe": 3.9149
       },
       {
-        "date": "2026-09-25",
-        "long": 1.6239,
-        "long_short": 0.138,
-        "universe": 3.7623
+        "date": "2026-10-16",
+        "long": 2.0519,
+        "long_short": 0.1516,
+        "universe": 3.9807
       },
       {
-        "date": "2026-10-09",
-        "long": 1.6469,
-        "long_short": 0.1379,
-        "universe": 3.8631
+        "date": "2026-10-30",
+        "long": 2.1449,
+        "long_short": 0.1672,
+        "universe": 3.9545
       },
       {
-        "date": "2026-10-23",
-        "long": 1.6573,
-        "long_short": 0.1398,
-        "universe": 3.9112
+        "date": "2026-11-13",
+        "long": 2.0051,
+        "long_short": 0.1601,
+        "universe": 3.7733
       },
       {
-        "date": "2026-11-06",
-        "long": 1.7142,
-        "long_short": 0.1472,
-        "universe": 3.9673
-      },
-      {
-        "date": "2026-11-20",
-        "long": 1.6676,
-        "long_short": 0.1421,
-        "universe": 3.8823
+        "date": "2026-11-30",
+        "long": 2.0895,
+        "long_short": 0.1618,
+        "universe": 3.9651
       }
     ]
   },
   "feature_importance_5d": [
     {
-      "feature": "mkt_ret_21d",
-      "importance": 0.002863
+      "feature": "vol_21d",
+      "importance": 0.001309
     },
     {
       "feature": "mkt_ret_5d",
-      "importance": 0.00275
-    },
-    {
-      "feature": "vol_21d",
-      "importance": 0.000867
+      "importance": 0.001076
     },
     {
       "feature": "rel_ret_63d",
-      "importance": 0.000371
+      "importance": 0.000665
     },
     {
-      "feature": "vol_ratio",
-      "importance": 8.5e-05
-    },
-    {
-      "feature": "xs_rank_vol_21d",
-      "importance": 7.8e-05
+      "feature": "mkt_ret_21d",
+      "importance": 0.000208
     },
     {
       "feature": "macd_hist_norm",
-      "importance": 5.3e-05
+      "importance": 0.000103
     },
     {
       "feature": "ret_63d",
-      "importance": 4.9e-05
+      "importance": 7.1e-05
+    },
+    {
+      "feature": "vol_ratio",
+      "importance": 5.5e-05
     },
     {
       "feature": "ret_5d",
-      "importance": 2.2e-05
+      "importance": 2.5e-05
     },
     {
-      "feature": "range_pos_252",
-      "importance": 7e-06
-    },
-    {
-      "feature": "xs_rank_ret_21d",
-      "importance": 0.0
-    },
-    {
-      "feature": "xs_rank_ret_63d",
-      "importance": 0.0
+      "feature": "dist_sma50",
+      "importance": 9e-06
     },
     {
       "feature": "ret_21d",
@@ -1409,11 +1397,11 @@
       "importance": 0.0
     },
     {
-      "feature": "adx_14",
+      "feature": "xs_rank_ret_21d",
       "importance": 0.0
     },
     {
-      "feature": "rsi_14",
+      "feature": "xs_rank_ret_63d",
       "importance": 0.0
     },
     {
@@ -1421,33 +1409,45 @@
       "importance": 0.0
     },
     {
-      "feature": "dist_sma50",
-      "importance": -4e-06
+      "feature": "range_pos_252",
+      "importance": 0.0
+    },
+    {
+      "feature": "adx_14",
+      "importance": 0.0
+    },
+    {
+      "feature": "rsi_14",
+      "importance": -7e-06
     },
     {
       "feature": "dist_sma200",
-      "importance": -1.6e-05
+      "importance": -3.6e-05
+    },
+    {
+      "feature": "xs_rank_vol_21d",
+      "importance": -4.1e-05
     },
     {
       "feature": "ret_126d",
-      "importance": -1.6e-05
-    },
-    {
-      "feature": "volume_z_21",
-      "importance": -6.7e-05
+      "importance": -5.1e-05
     },
     {
       "feature": "ret_1d",
-      "importance": -0.000183
+      "importance": -7.7e-05
+    },
+    {
+      "feature": "volume_z_21",
+      "importance": -0.000107
     },
     {
       "feature": "beta_63",
-      "importance": -0.000509
+      "importance": -0.000675
     },
     {
       "feature": "mkt_vol_21d",
-      "importance": -0.001458
+      "importance": -0.00467
     }
   ],
-  "training_seconds": 307.2
+  "training_seconds": 290.5
 }
